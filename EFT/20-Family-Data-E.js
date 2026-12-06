@@ -1,6 +1,6 @@
 // Family Data (Merged from sheets: Main,1,2,3,4,5)
 // Source: Data English.xlsx
-// Saved: 09/30/2026 20:23
+// Saved: 12/06/2026 13:16
 // Total members: 608
 
 const FAMILY_DATA_E = [
@@ -1610,7 +1610,7 @@ const FAMILY_DATA_E = [
     name: "Syeda Darkhasha (Raqshi)",
     father: "Syed Aley Haider - 01",
     mother: "Syeda Qudsia Sultana Rizvi (Begum)",
-    spouse: "Syed",
+    spouse: "Syed Zafar Haider",
     gen: "G-038-D3",
     gender: "FEMALE",
     details: ""
@@ -1619,7 +1619,7 @@ const FAMILY_DATA_E = [
     name: "Syeda Fauzia - 01",
     father: "Syed Aley Haider - 01",
     mother: "Syeda Qudsia Sultana Rizvi (Begum)",
-    spouse: "Syed Kazim",
+    spouse: "Syed Sibt e Kazim",
     gen: "G-038-D4",
     gender: "FEMALE",
     details: ""
@@ -5480,7 +5480,7 @@ const FAMILY_DATA_E = [
 
 const FILE_INFO = { 
     source_file: "Data English.xlsx",
-    saved_time: "09/30/2026 20:23", 
+    saved_time: "12/06/2026 13:16", 
     total_members: 608,
     details_count: 88,
     sheets_merged: ["Main","1","2","3","4","5"]
